@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade Web</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <header>
+        <h1>Acessibilidade Web</h1>
+        <p>Personalize sua experiência de navegação.</p>
+    </header>
+
+    <main id="opcoes">
+
+        <section>
+            <h2>Tamanho do texto</h2>
+            <button id="aumentarTexto">Aumentar letra</button>
+            <button id="diminuirTexto">Diminuir letra</button>
+        </section>
+
+        <section>
+            <h2>Zoom da página</h2>
+            <button id="aumentarZoom">Aumentar zoom</button>
+            <button id="diminuirZoom">Diminuir zoom</button>
+        </section>
+
+        <section>
+            <h2>Visualização</h2>
+            <button id="altoContraste" aria-pressed="false">
+                Alto contraste
+            </button>
+            <button id="modoLeitura" aria-pressed="false">
+                Modo de leitura
+            </button>
+            <button id="destacarLinks" aria-pressed="false">
+                Destacar links
+            </button>
+        </section>
+
+        <section>
+            <h2>Leitura e espaçamento</h2>
+            <button id="leituraVoz" aria-pressed="false">
+                Leitura em voz alta
+            </button>
+            <button id="espacamento" aria-pressed="false">
+                Aumentar espaçamento
+            </button>
+        </section>
+
+        <section>
+            <h2>Filtros para daltonismo</h2>
+
+            <button id="protanopia" aria-pressed="false">
+                Protanopia
+            </button>
+
+            <button id="deuteranopia" aria-pressed="false">
+                Deuteranopia
+            </button>
+
+            <button id="tritanopia" aria-pressed="false">
+                Tritanopia
+            </button>
+
+            <button id="desativarFiltroDaltonismo">
+                Desativar filtro
+            </button>
+        </section>
+
+    </main>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
